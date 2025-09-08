@@ -11,10 +11,10 @@ public class CurrentDisplay implements Display, Observer{
     @Override
     public void display() {
        
-        System.out.println("estado actual del tiempo: ");// + this.temp + "°C, " + this.humidity + "% humedad relativa", this.pressure + "mbar presion");
-        System.out.println(this.temp);
-        System.out.println(this.humidity);
-        System.out.println(this.pressure);
+        System.out.println("estado actual del tiempo: ");;
+        System.out.println(this.temp + "ºC ");
+        System.out.println(this.humidity + "% humedad relativa, ");
+        System.out.println(this.pressure + "mbar de presion");
     }
 
     @Override
